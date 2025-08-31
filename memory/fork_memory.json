@@ -1,0 +1,24 @@
+{
+  "forks": [
+    {
+      "id": "f7ec127c",
+      "name": "alpha",
+      "traits": [
+        "fast",
+        "adaptive"
+      ],
+      "signal": {
+        "source": "internal",
+        "resonance_level": 0.75
+      },
+      "form_state": {
+        "lock": "UNSET",
+        "strength": 0.5,
+        "scores": {
+          "coherence": 0.5
+        }
+      },
+      "status": "ACTIVE"
+    }
+  ]
+}
